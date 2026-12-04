@@ -1,2 +1,2 @@
 # images
-Images et ressources visuelles pour Asmedianet, DidaQuest et EDU
+Images et ressources visuelles pour à fonctions formatives et educatives
